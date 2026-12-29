@@ -1,0 +1,22 @@
+{
+  "hello.el": [
+    "",
+    "Hi!\n"
+  ],
+  "fibonacci.el": [
+    "",
+    "0112358\n"
+  ],
+  "stairs.el": [
+    "",
+    "*\n**\n***\n****\n"
+  ],
+  "primes.el": [
+    "",
+    "2357\n"
+  ],
+  "checksum.eln": [
+    " !",
+    "A"
+  ]
+}
